@@ -54,7 +54,7 @@ class AVL
 			root = leftrot(root);
 		}
 		
-		
+	
 		return root;
 		
 	}	
