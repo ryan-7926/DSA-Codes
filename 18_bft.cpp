@@ -29,6 +29,8 @@ class qnode
 };
 
 
+
+
 class queue
 {
 		public:		
@@ -123,37 +125,6 @@ class queue
 }
 
 	};
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
@@ -362,8 +333,6 @@ class AVL
 	{
 		if(!root)
 			return;
-	
-				
 		
 		queue q;
 		q.enqueue(root);
